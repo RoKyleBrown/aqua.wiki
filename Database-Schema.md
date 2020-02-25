@@ -16,7 +16,7 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | integer   | not null, indexed, primary key |
 | title       | string    | not null              |
 | description | string    | not null              |
 | created_at  | datetime  | not null              |
