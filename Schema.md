@@ -11,3 +11,16 @@
 
 * index on :username, unique: true
 * index on :session_token, unique: true
+
+## movies
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| description | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* index on :id
+
