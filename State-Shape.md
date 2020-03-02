@@ -27,20 +27,35 @@
                },
 
           users: {
-               1: {
+               16: {
+                  id: 16,
+                  email: rodrigo91@gmail.com,
+                  user_movies: [2,3]
                   },
                 2: {
+                  id: 22,
+                  email: citrus_love@gmail.com,
+                  user_movies: null
                   },
                 3: {
+                  id: 32,
+                  email: ballpark_joe@gmail.com,
+                  user_movies: [1]
                   }
             },
 
           genres: {
                1: {
+                  id: 1,
+                  type: "comedy"  
                   },
                 2: {
+                  id: 2,
+                  type: "drama"
                   },
                 3: {
+                  id: 3,
+                  type: "action-adventure"
                   }
             }
     }
