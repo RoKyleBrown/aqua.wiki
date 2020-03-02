@@ -37,15 +37,3 @@
 
 * index on [:id, :movie_id], unique: true
 
-## user_movies
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key, indexed |
-| name        | string    | not null, indexed              |
-| movie_id    | integer   | not null, foreign key, indexed |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* index on [:id, :movie_id], unique: true
-
