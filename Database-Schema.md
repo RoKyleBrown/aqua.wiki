@@ -12,28 +12,28 @@
 * index on :email, unique: true
 * index on :session_token, unique: true
 
-## movies
+## `movies`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, indexed, primary key |
-| title       | string    | not null              |
-| description | string    | not null              |
-| user_id     | integer   |                       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | not null, indexed, primary key |
+| `title`       | string    | not null              |
+| `description` | string    | not null              |
+| `user_id`     | integer   |                       |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 * index on :id
 
-## genres
+## `genres`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key, indexed |
-| name        | string    | not null, indexed              |
-| movie_id    | integer   | not null, foreign key, indexed |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key, indexed |
+| `name`        | string    | not null, indexed              |
+| `movie_id`    | integer   | not null, foreign key, indexed |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * index on [:id, :movie_id], unique: true
 
