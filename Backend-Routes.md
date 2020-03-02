@@ -1,2 +1,3 @@
+## API Endpoints
 ### users
 **POST**   /api/users - Sign Up
