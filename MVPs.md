@@ -1,4 +1,4 @@
-## Rationale
+### Rationale
 adasdf
 ### 1. Hosting on Heroku (03/03/2020, 2 days)
 ### 2. New Account Creation, Log In, Demo Log In  (03/03/2020, 2 days)
