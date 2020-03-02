@@ -9,8 +9,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on :email, unique: true
-* index on :session_token, unique: true
+* index on `:email, unique: true`
+* index on `:session_token, unique: true`
 
 ## `movies`
 
@@ -23,6 +23,7 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+* `user_id` references `users`
 * index on :id
 
 ## `genres`
