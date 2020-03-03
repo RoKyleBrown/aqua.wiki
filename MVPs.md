@@ -17,8 +17,13 @@ Hulu clone will be a  website with functionality similar to Hulu, but focused on
   * will allow the user to adjust the volume of the video
   * will give the user the option to stop playback and exit
 ### 5. Browse By Genre (03/09/2020, 1 day)
+* A user will be able to navigate a menu that will break the movies down by genre
 ### 6. My Content (03/11/2020, 2 day)
+* A user will be able to add movies to their user page (userContent)
 ### 7. Bonus Search For Content (03/12/2020, 1 day)
+* A user will be able to search the title of a movie and browse search results
 ### 8. Bonus Run Ads (03/13/2020, 1 day)
+* Ads will randomly play before a selected movie plays
 ### 9. Bonus Schedule Content To Go Live (03/13/2020, 1 day)
+* An admin will be able to schedule a movie to posted at a particular time and the index page will update with thumbnail display and functionality, including video play
 ### 10. Production README (03/13/2020, 0.5 days)
