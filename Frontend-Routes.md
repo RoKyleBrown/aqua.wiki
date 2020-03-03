@@ -1,3 +1,3 @@
-* Root
-** App
-*** NavBar
+*Root
+**App
+***NavBar
