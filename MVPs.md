@@ -25,5 +25,5 @@ Hulu_clone will be a  website with functionality similar to Hulu, but focused on
 ### 8. Bonus Run Ads (03/13/2020, 1 day)
 * Ads will randomly play before a selected movie plays
 ### 9. Bonus Schedule Content To Go Live (03/13/2020, 1 day)
-* An admin will be able to schedule a movie to be posted at a particular time and the index page will update with thumbnail display and functionality, including video play
+* An admin will be able to schedule a movie to be posted at a particular time and the index page will update with the movie's a fully functional thumbnail and the video will be able to play 
 ### 10. Production README (03/13/2020, 0.5 days)
