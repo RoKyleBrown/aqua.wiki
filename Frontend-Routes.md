@@ -10,6 +10,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
+* `/index`
   * `MovieIndex`
     * `MovieIndexItem`
