@@ -21,3 +21,4 @@ Hulu clone will be a  website with functionality similar to Hulu, but focused on
 ### 7. Bonus Search For Content (03/12/2020, 1 day)
 ### 8. Bonus Run Ads (03/13/2020, 1 day)
 ### 9. Bonus Schedule Content To Go Live (03/13/2020, 1 day)
+### 10. Production README (03/13/2020, 0.5 days)
