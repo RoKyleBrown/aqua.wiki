@@ -8,7 +8,7 @@
                   id: 1
                   title: "Godfather",
                   description: "The Godfather "Don" Vito Corleone is the head of the Corleone mafia family in New York."
-                  aws_connect: "url/godfather"
+                  awsConnect: "url/godfather"
                   imageUrl: "file/godfather_img"          
                   },
                 2: {
