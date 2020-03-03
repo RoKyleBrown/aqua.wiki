@@ -11,6 +11,11 @@ Create a website with functionality similar to Hulu, but focused on movies. A us
 * Hovering over a thumbnail will trigger an action that will display the movie description
 * Clicking on a thumbnail will link the user to the movie's show page
 ### 4. Play Movie (Show Page)  (03/06/2020, 3 days)
+* A movie will load and play through until the end
+* Hovering will trigger a menu that:
+  * will allow the user to navigate through the video
+  * will allow the user to adjust the volume of the video
+  * will give the user the option to stop playback and exit
 ### 5. Browse By Genre (03/09/2020, 1 day)
 ### 6. My Content (03/11/2020, 2 day)
 ### 7. Bonus Search For Content (03/12/2020, 1 day)
