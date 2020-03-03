@@ -1,3 +1,4 @@
+```javascript```
 {
 
   hulu_clone: {
