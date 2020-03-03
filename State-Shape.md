@@ -1,7 +1,7 @@
 ```javascript
 {
 
-  hulu_clone: {
+  entities: {
 
           movies: {
                 1: {
