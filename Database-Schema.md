@@ -16,7 +16,7 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| `id`          | integer   | not null, indexed, primary key |
+| `id`          | integer   | not null, primary key |
 | `title`       | string    | not null              |
 | `description` | string    | not null              |
 | `user_id`     | integer   |                       |
@@ -24,17 +24,16 @@
 | `updated_at`  | datetime  | not null              |
 
 * `user_id` references `users`
-* index on :id
 
 ## `genres`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key, indexed |
+| `id`          | integer   | not null, primary key         |
 | `name`        | string    | not null, indexed              |
 | `movie_id`    | integer   | not null, foreign key, indexed |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on [:id, :movie_id], unique: true
+* index on `:movie_id, unique: true`
 
