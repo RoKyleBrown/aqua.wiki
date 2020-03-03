@@ -19,7 +19,7 @@
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null              |
 | `description` | string    | not null              |
-| `user_id`     | integer   |                       |
+| `user_id`     | integer   | foreign_key           |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
