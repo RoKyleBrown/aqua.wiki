@@ -1,4 +1,4 @@
-```javascript...```
+```javascript
 {
 
   hulu_clone: {
@@ -61,3 +61,4 @@
             }
     }
 }
+```
