@@ -35,5 +35,6 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+* `movie_id` references `movies`
 * index on `:movie_id, unique: true`
 
