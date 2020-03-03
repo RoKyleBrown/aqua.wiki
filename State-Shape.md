@@ -58,7 +58,10 @@
                   id: 3,
                   type: "action-adventure"
                   }
-            }
+            },
+          ui: {
+             loading: true/false
+              },
     }
 }
 ```
