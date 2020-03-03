@@ -13,3 +13,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/index`
   * `MovieIndex`
     * `MovieIndexItem`
+* `/users/:userId`
+  * `UserContent`
