@@ -6,6 +6,7 @@ Create a website with functionality similar to Hulu, but focused on movies. A us
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (viewing movies and adding content to a user page)
 ### 2. New Account Creation, Log In, Demo Log In  (03/03/2020, 2 days)
+* Logged in users can see thumbnails of shows
 ### 3. Movie Thumbnail Display (Index)  (03/03/2020, 2 days)
 ### 4. Play Movie (Show Page)  (03/06/2020, 3 days)
 ### 5. Browse By Genre (03/09/2020, 1 day)
