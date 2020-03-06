@@ -30,16 +30,22 @@
           users: {
                16: {
                   id: 16,
+                  first_name: Rodrigo,
+                  lastname: Barbosa,
                   email: rodrigo91@gmail.com,
                   userMovies: [2,3]
                   },
                 22: {
                   id: 22,
+                  first_name: Gerry,
+                  lastname: Anderson,
                   email: citrus_love@gmail.com,
                   userMovies: null
                   },
                 32: {
                   id: 32,
+                  first_name: Joe,
+                  lastname: Fransesco,
                   email: ballpark_joe@gmail.com,
                   userMovies: [1]
                   }
