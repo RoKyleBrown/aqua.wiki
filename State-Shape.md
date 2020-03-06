@@ -10,7 +10,7 @@
                   description: "The Godfather "Don" Vito Corleone is the head of the Corleone mafia family in New York."
                   awsConnect: "url/godfather",
                   imageUrl: "file/godfather_img",
-                  userId: [16]          
+                  userId: [32]          
                   },
                 2: {
                   id: 2
