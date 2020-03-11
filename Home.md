@@ -1,4 +1,4 @@
-### Welcome To Hulu_Clone
+### Welcome To Aqua (Hulu clone)
 [Aqua Live](http://aqua-app.herokuapp.com/#/)
 * [MVPs](https://github.com/RoKyleBrown/hulu_clone/wiki/MVPs)
 * [Database Schema](https://github.com/RoKyleBrown/hulu_clone/wiki/Database-Schema)
