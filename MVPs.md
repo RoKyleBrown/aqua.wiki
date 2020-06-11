@@ -17,7 +17,7 @@ Aqua will be a  website with functionality similar to Hulu, but focused on movie
   * will allow the user to adjust the volume of the video
   * will give the user the option to stop playback and exit
 ### 5. My Content (03/11/2020, 2 day)
-* A user will be able to add movies to their user page (userContent)
+* Users will be able to add movies to their user page (userContent)
 ### 6. Browse By Genre (03/09/2020, 1 day)
 * A user will be able to navigate a menu that will break the movies down by genre
 ### 7. Bonus Search For Content (03/12/2020, 1 day)
